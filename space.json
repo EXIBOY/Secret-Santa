@@ -1,0 +1,8 @@
+{
+  "description": "The Ekwenuya Family Draw Secret Santa — a gift box draw where each person adds a wishlist first, then anonymously picks who they buy a gift for, with a £50 gift budget.",
+  "entry": "client/dist/index.html",
+  "name": "Ekwenuya Family Secret Santa",
+  "platformVersion": 33,
+  "runtime": "typescript",
+  "slug": "secret-santa"
+}
