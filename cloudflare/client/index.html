@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover, user-scalable=no" />
+    <meta name="color-scheme" content="light dark" />
+    <link rel="icon" href="data:," />
+    <title>The Ekwenuya Family Draw Secret Santa</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital@0;1&display=swap" />
+    <link rel="stylesheet" href="/app.css" />
+    <style>
+      body { background: #12291e; color: #fdf6e9; margin: 0; font-family: Georgia, serif; }
+    </style>
+    <!-- Classic (non-module) script: works in older in-app webviews that
+         cannot run ES-module bundles. -->
+    <script src="/app.js" defer></script>
+  </head>
+  <body>
+    <div id="root">
+      <!-- Static fallback: shown until React mounts, so the page is never a
+           blank black screen even if the script fails in an old webview. -->
+      <main style="max-width: 42rem; margin: 0 auto; padding: 2.5rem 1rem; text-align: center;">
+        <h1 style="font-size: 2rem; line-height: 1.2; color: #e8cf9a;">The Ekwenuya Family Draw Secret Santa</h1>
+        <p id="fallback-note" style="margin-top: 1rem; color: #b9cdbd;">Wrapping the boxes…</p>
+      </main>
+    </div>
+    <script>
+      // If React has not mounted after 8 seconds, say so instead of
+      // leaving a blank page.
+      setTimeout(function () {
+        var root = document.getElementById("root");
+        var note = document.getElementById("fallback-note");
+        if (root && root.children.length <= 1 && note) {
+          note.textContent =
+            "This page didn't load in this browser. Please try opening the link in Safari or Chrome instead — the draw and wishlists are all saved online.";
+        }
+      }, 8000);
+    </script>
+  </body>
+</html>

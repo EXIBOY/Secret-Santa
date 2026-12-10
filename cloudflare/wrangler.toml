@@ -1,0 +1,22 @@
+# The Ekwenuya Family Draw Secret Santa — Cloudflare port
+#
+# Deployed with the Cloudflare API (Workers + D1 + Static Assets).
+# This file documents the setup so a developer can redeploy it with
+# Wrangler instead. Do NOT put secrets in this file.
+
+name = "secret-santa"
+main = "src/worker.ts"
+compatibility_date = "2025-03-01"
+
+# Static assets: the built site (dist/index.html, dist/app.js,
+# dist/app.css).
+[assets]
+directory = "./dist"
+binding = "ASSETS"
+
+# Participants, assignments and wishlist items.
+# The database_id is filled in after the D1 database is created.
+[[d1_databases]]
+binding = "DB"
+database_name = "secret-santa"
+database_id = "abdebaff-a2cd-44d0-a7c7-beadcf62c8c4"
